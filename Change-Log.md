@@ -4,6 +4,7 @@ _Please note that there is a previous version [of the ChangeLog here](https://co
 
 ## Current - 3.2.8-SNAPSHOT
 * [#272](https://github.com/anotheria/moskito/issues/272)
+* [#275](https://github.com/anotheria/moskito/issues/275) Entity Collection Size Monitoring.
 
 
 ## 3.2.7 - 2023-10-22
