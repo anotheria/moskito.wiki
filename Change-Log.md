@@ -6,7 +6,7 @@ _Please note that there is a [previous version of the ChangeLog here](https://co
 
 ## 3.2.8 - 2023-12-20
 
-* [#272](https://github.com/anotheria/moskito/issues/272)
+* [#272](https://github.com/anotheria/moskito/issues/272) JourneyStarterFilter always overrides
 * [#273](https://github.com/anotheria/moskito/issues/273) Single tracing binoculars appear even if the producer is not traceable
 * [#275](https://github.com/anotheria/moskito/issues/275) Entity Collection Size Monitoring.
 
