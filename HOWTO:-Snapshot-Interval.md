@@ -5,7 +5,10 @@ The purpose of the snapshot interval is to measure everything that happens betwe
 snapshot is a regular interval, just like any other intervals, but it is not updated automatically. You have to trigger an update manually.
 MoSKito Inspect offers an action for this:
 
-```http://host:port/context/moskito-inspect/mskForceIntervalUpdate?pInterval=snapshot```
+```
+http://host:port/context/moskito-inspect/mskForceIntervalUpdate?pInterval=snapshot
+```
+
 Note, that you can update any interval with this action, but of course its not recommended to update time based intervals like 1h.
 
 ### Further Snapshots
