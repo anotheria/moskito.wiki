@@ -2,7 +2,12 @@
 
 _Please note that there is a [previous version of the ChangeLog here](https://confluence.opensource.anotheria.net/display/MSK/Change+Log)_
 
-## Current - 3.2.9-SNAPSHOT
+## Current - 4.0.2-SNAPSHOT
+
+## 4.0.1 - 2024-03-04
+* Update DistributeMe dependency to remove any dependencies to Java8 libraries.
+
+## 4.0.0 - 2023-12-24 Migration to Java 21
 
 ## 3.2.8 - 2023-12-20
 
