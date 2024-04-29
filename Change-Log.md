@@ -5,7 +5,7 @@ _Please note that there is a [previous version of the ChangeLog here](https://co
 ## Current - 4.0.3-SNAPSHOT
 
 ## 4.0.2 - 2024-04-29
-* #283
+* ../issues/284
 * #284
 * #285
 
