@@ -8,6 +8,8 @@ _Please note that there is a [previous version of the ChangeLog here](https://co
 * https://github.com/anotheria/moskito/issues/284
 * https://github.com/anotheria/moskito/issues/283
 * https://github.com/anotheria/moskito/issues/285
+* https://github.com/anotheria/moskito/issues/286
+* https://github.com/anotheria/moskito/issues/287
 
 
 ## 4.0.1 - 2024-03-04
