@@ -5,9 +5,9 @@ _Please note that there is a [previous version of the ChangeLog here](https://co
 ## Current - 4.0.3-SNAPSHOT
 
 ## 4.0.2 - 2024-04-29
-* ../issues/284
-* #284
-* #285
+* https://github.com/anotheria/moskito/issues/284
+* https://github.com/anotheria/moskito/issues/283
+* https://github.com/anotheria/moskito/issues/285
 
 
 ## 4.0.1 - 2024-03-04
