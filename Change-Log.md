@@ -2,7 +2,11 @@
 
 _Please note that there is a [previous version of the ChangeLog here](https://confluence.opensource.anotheria.net/display/MSK/Change+Log)_
 
-## Current - 4.0.3-SNAPSHOT
+## Current - 4.0.4-SNAPSHOT
+
+## 4.0.3 - 2024-07-19
+* Reactivated spring-boot support and updated to latest springboot version (3.3.2)
+* See https://github.com/anotheria/moskito-demo/tree/master/recipes/spring-boot for example on integration
 
 ## 4.0.2 - 2024-04-29
 * https://github.com/anotheria/moskito/issues/284
