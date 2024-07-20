@@ -1,4 +1,4 @@
-MoSKito can be configured via external configuration file. This configuration is based on [ConfigureMe - the state of the art JSON configuration framework.](http://www.configureme.org/)
+MoSKito can be configured via external configuration file. This configuration is based on [ConfigureMe - annotation based configuration framework with json configuration files](https://github.com/anotheria/configureme).
 
 MoSKito Config is build of different configuration objects, which makes it easier to change and maintain. Each object can be configured separately. 
 
@@ -6,3 +6,5 @@ ConfigureMe watches the configuration files and reloads the content automaticall
 
 The configuration is in a json file, which is called moskito.json and must be on the classpath. 
 An example configuration file is located [here](https://github.com/anotheria/moskito/blob/develop/moskito-inspect-standalone/src/main/resources/moskito.json)
+
+__Hint: It is easier to change some of the configuration option via the interface, goto Everything Else | Config navigation item, and store the current config in the file.__
