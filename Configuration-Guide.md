@@ -7,4 +7,4 @@ ConfigureMe watches the configuration files and reloads the content automaticall
 The configuration is in a json file, which is called moskito.json and must be on the classpath. 
 An example configuration file is located [here](https://github.com/anotheria/moskito/blob/develop/moskito-inspect-standalone/src/main/resources/moskito.json)
 
-__Hint: It is easier to change some of the configuration option via the interface, goto Everything Else | Config navigation item, and store the current config in the file.__
+*Hint: It is easier to change some of the configuration option via the interface, goto Everything Else | Config navigation item, and store the current config in the file.*
