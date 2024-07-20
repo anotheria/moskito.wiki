@@ -11,4 +11,25 @@ An example configuration file is located [here](https://github.com/anotheria/mos
 
 # Configuration Objects
 
-This are the objects in the [Configuration class](https://github.com/anotheria/moskito/blob/develop/moskito-core/src/main/java/net/anotheria/moskito/core/config/MoskitoConfiguration.java) and hence in the configuration file.
+This are the objects in the [Configuration class](https://github.com/anotheria/moskito/blob/develop/moskito-core/src/main/java/net/anotheria/moskito/core/config/MoskitoConfiguration.java) and hence sections in the configuration file.
+
+| Section | Description | 
+| ------ | ------ |
+| applicationName | TODO |
+| intervals  | TODO |
+| killSwitch  | TODO |
+| thresholdsAlertsConfig | TODO |
+| thresholdsConfig  | TODO |
+| gaugesConfig  | TODO |
+| dashboardsConfig | TODO |
+| loadFactorsConfig | TODO |
+| accumulatorsConfig | TODO |
+| pluginsConfig | TODO |
+| mbeanProducersConfig | TODO |
+| builtinProducersConfig | TODO |
+| tomcatRequestProcessorProducerConfig | TODO |
+| tracingConfig | TODO |
+| journeyConfig | TODO |
+| errorHandlingConfig | TODO |
+| filterConfig | TODO |
+| taggingConfig | TODO |
