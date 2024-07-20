@@ -26,10 +26,13 @@ This are the objects in the [Configuration class](https://github.com/anotheria/m
 | accumulatorsConfig | Accumulators config | Configuration of accumulators, auto-accumulators and accumulator sets |
 | pluginsConfig | Plugins | Which plugins are to be loaded |
 | mbeanProducersConfig | MBean producers | | 
-| builtinProducersConfig | TODO |
+| builtinProducersConfig | Builtin producers configuraation | Turn on/off builtin producers |
 | tomcatRequestProcessorProducerConfig | TODO |
 | tracingConfig | Tracing configuration  | |
-| journeyConfig | TODO |
-| errorHandlingConfig | TODO |
-| filterConfig | TODO |
-| taggingConfig | TODO |
+| journeyConfig | Journey configuration  | |
+| errorHandlingConfig | Error Handling config | |
+| filterConfig | Configuration of filters | Filters used for http request processing. |
+| taggingConfig | Tagging COnfiguration |
+
+
+..
