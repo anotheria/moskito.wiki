@@ -32,7 +32,8 @@ This are the objects in the [Configuration class](https://github.com/anotheria/m
 | journeyConfig | Journey configuration  | |
 | errorHandlingConfig | Error Handling config | |
 | filterConfig | Configuration of filters | Filters used for http request processing. |
-| taggingConfig | Tagging COnfiguration |
-
+| taggingConfig | Tagging Configuration |
 
 ..
+
+## Intervals
