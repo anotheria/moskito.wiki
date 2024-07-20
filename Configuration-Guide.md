@@ -8,3 +8,7 @@ The configuration is in a json file, which is called moskito.json and must be on
 An example configuration file is located [here](https://github.com/anotheria/moskito/blob/develop/moskito-inspect-standalone/src/main/resources/moskito.json)
 
 *Hint: It is easier to change some of the configuration option via the interface, goto Everything Else | Config navigation item, and store the current config in the file.*
+
+# Configuration Objects
+
+This are the objects in the [Configuration class](https://github.com/anotheria/moskito/blob/develop/moskito-core/src/main/java/net/anotheria/moskito/core/config/MoskitoConfiguration.java) and hence in the configuration file.
