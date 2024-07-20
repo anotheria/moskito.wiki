@@ -13,22 +13,22 @@ An example configuration file is located [here](https://github.com/anotheria/mos
 
 This are the objects in the [Configuration class](https://github.com/anotheria/moskito/blob/develop/moskito-core/src/main/java/net/anotheria/moskito/core/config/MoskitoConfiguration.java) and hence sections in the configuration file.
 
-| Section | Description | 
-| ------ | ------ |
-| applicationName | TODO |
-| intervals  | TODO |
-| killSwitch  | TODO |
-| thresholdsAlertsConfig | TODO |
-| thresholdsConfig  | TODO |
-| gaugesConfig  | TODO |
-| dashboardsConfig | TODO |
-| loadFactorsConfig | TODO |
-| accumulatorsConfig | TODO |
-| pluginsConfig | TODO |
-| mbeanProducersConfig | TODO |
+| Section | Description | Usage |
+| ------ | ------ | ----- |
+| applicationName | Application name, attribute | Used for logging output |
+| intervals  | Monitoring intervals, array | Intervals in which data is collected |
+| killSwitch  | Disables collection of metrics | Switches off tracing and metrics if required |
+| thresholdsAlertsConfig | Alerting configuration | |
+| thresholdsConfig  | Thresholds |  |
+| gaugesConfig  | Gauges |  |
+| dashboardsConfig | Dashboards | Configuration of the dashboards |
+| loadFactorsConfig | Loadfactors |  Used in the load factors feature |
+| accumulatorsConfig | Accumulators config | Configuration of accumulators, auto-accumulators and accumulator sets |
+| pluginsConfig | Plugins | Which plugins are to be loaded |
+| mbeanProducersConfig | MBean producers | | 
 | builtinProducersConfig | TODO |
 | tomcatRequestProcessorProducerConfig | TODO |
-| tracingConfig | TODO |
+| tracingConfig | Tracing configuration  | |
 | journeyConfig | TODO |
 | errorHandlingConfig | TODO |
 | filterConfig | TODO |
