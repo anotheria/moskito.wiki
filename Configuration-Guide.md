@@ -36,4 +36,32 @@ This are the objects in the [Configuration class](https://github.com/anotheria/m
 
 ..
 
-## Intervals
+The sections are explained in more detail here. The naming of the attribute is kept. Please remember that configureme requires objects to be named with @ prefix.
+
+## applicationName	
+## intervals	
+## killSwitch	
+
+Example:
+```
+  "@killSwitch": {
+    "disableMetricCollection": false,
+    "disableTracing": false
+  },
+````
+
+## thresholdsAlertsConfig	
+## thresholdsConfig	
+## gaugesConfig	
+## dashboardsConfig	
+## loadFactorsConfig	
+## accumulatorsConfig	
+## pluginsConfig	
+## mbeanProducersConfig
+## builtinProducersConfig
+## tomcatRequestProcessorProducerConfig
+## tracingConfig	
+## journeyConfig	
+## errorHandlingConfig	
+## filterConfig	
+## taggingConfig
