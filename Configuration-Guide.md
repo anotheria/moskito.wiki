@@ -26,7 +26,7 @@ This are the objects in the [Configuration class](https://github.com/anotheria/m
 | accumulatorsConfig | Accumulators config | Configuration of accumulators, auto-accumulators and accumulator sets |
 | pluginsConfig | Plugins | Which plugins are to be loaded |
 | mbeanProducersConfig | MBean producers | | 
-| builtinProducersConfig | Builtin producers configuraation | Turn on/off builtin producers |
+| builtinProducersConfig | Builtin producers configuration | Turn on/off builtin producers |
 | tomcatRequestProcessorProducerConfig | TODO |
 | tracingConfig | Tracing configuration  | |
 | journeyConfig | Journey configuration  | |
@@ -42,6 +42,8 @@ The sections are explained in more detail here. The naming of the attribute is k
 ## intervals	
 ## killSwitch	
 
+Allows to disable metric collection and/or tracing via configuration. This will only help if you are paranoid and what to reduce moskito's effect on throughput, which is minimal anyway. But in case you want to, you can disable collection of metrics without removing moskito from your application.
+
 Example:
 ```
   "@killSwitch": {
@@ -49,6 +51,12 @@ Example:
     "disableTracing": false
   },
 ````
+
+| Attribute | Meaning | Default |
+|---|---|---|
+| disableMetricCollection | if true no data is collected  in aop or proxy producers | false |
+| disableTracing | if true tracing is disabled | false |
+
 
 ## thresholdsAlertsConfig	
 ## thresholdsConfig	
@@ -59,6 +67,35 @@ Example:
 ## pluginsConfig	
 ## mbeanProducersConfig
 ## builtinProducersConfig
+
+Example:
+```
+  "@builtinProducersConfig": {
+    "javaMemoryProducers": true,
+    "javaMemoryPoolProducers": true,
+    "javaThreadingProducers": true,
+    "osProducer": true,
+    "runtimeProducer": true,
+    "mbeanProducers": true,
+    "gcProducer": true,
+    "errorProducer": true,
+    "requestStatisticProducer": true
+  },
+```
+
+With this configuration it is possible to disable some builtin producers. Builtin producers provide information about memory usage, thread states, garbage collection etc.
+| Attribute | Meaning | Default |
+|---|---|---|
+| javaMemoryProducers |  Monitors basic memory values like free/used | true (on) |
+| javaMemoryPoolProducers | Monitors every singular GC pool (G1, oldgen, etc) | true (on) |
+| javaThreadingProducers | Monitors thread states, i.e. RUNNABLE, BLOCKED etc | true (on) |
+| osProducer |  Provides general information about the OS| true (on) |
+| runtimeProducer | Provides uptime and other runtime statistics | true (on) |
+| mbeanProducers |  Creates a producer for every mbean, configured via separate config.| true (on) |
+| gcProducer |  Monitors garbage collection | true (on) |
+| errorProducer | Monitors uncaught errors and exceptions in the application | true (on) |
+| requestStatisticProducer | Collects general information about the system entropy ( | true (on) |
+
 ## tomcatRequestProcessorProducerConfig
 ## tracingConfig	
 ## journeyConfig	
