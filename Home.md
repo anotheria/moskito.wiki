@@ -4,3 +4,6 @@ This wiki contains different types of documentation for the MoSKito project. Kee
 
 You can find following in this wiki:
 * https://github.com/anotheria/moskito/wiki/Change-Log - Change log for all MoSKito versions.
+* https://github.com/anotheria/moskito/wiki/Configuration-Guide - How to configure MoSKito via the moskito.json configuration file.
+* HOWTOs and FAQ
+* Explanation of basic concepts like [Stats](https://github.com/anotheria/moskito/wiki/Stats-and-their-classes)
