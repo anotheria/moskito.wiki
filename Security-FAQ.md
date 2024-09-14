@@ -2,7 +2,8 @@
 
 This FAQ handles topics related to security.
 
-### Is there access limitation to MoSKito Web Tools (inspect and/or control)
+### Access protection
+> Is there access limitation to MoSKito Web Tools (inspect and/or control)
 
 No, MoSKito itself doesn't offer any access control mechanism, simply because there are too many different scenarios how the authorization and authentication would work. Instead we strongly adjust to protect MoSKito by web.xml constraints for example:
 
@@ -20,7 +21,7 @@ No, MoSKito itself doesn't offer any access control mechanism, simply because th
 </security-constraint>
 ```
 
-Alternatively, if you use apache httpd, you can protect MoSKito path from it. There are many options, feel free to contact the user mailing list for best practices: [moskito-users@lists.anotheria.net.](mailto:moskito-users@lists.anotheria.net.)
+Alternatively, if you use apache httpd, you can protect MoSKito path from it. There are many options, feel free to contact the support  for best practices: support@moskito.org
 
 ### Access via RMI behind a Firewall
 
