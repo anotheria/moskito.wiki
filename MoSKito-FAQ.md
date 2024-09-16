@@ -128,4 +128,26 @@ If you are also using the HTTPEndpoint of Moskito, you furthermore have to defin
 </Logger>
 ```
 
+### Can I monitor multiple webapps in same tomcat instance and how.
 
+For embedded integration it was always possible, since MoSKito is integrated into the target webapp.
+
+For remote integration it is was not possible because each webapp would need an rmi port, and it was not possible to specify a different port per webapp. 
+
+It works since MoSKito 2.7.4 and Distributeme 2.2.5 (basically for many years now).
+
+
+Add following to your web.xml (different port for every web.xml of course, port 9450 is just an example).
+```
+<context-param>
+    <param-name>moskitoRmiPort</param-name>
+    <param-value>9450</param-value>
+</context-param>
+```
+### How to switch off embedded Olark chat in MoSKito Inspect
+
+If you want to switch off Olark chat in MoSKito inspect you can simply set "showOnlineHelp": false in moskito-inspect.json.
+
+```
+"showOnlineHelp": false
+```
