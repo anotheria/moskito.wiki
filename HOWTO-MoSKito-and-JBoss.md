@@ -14,11 +14,13 @@ You must edit the file <JBOSS-HOME>/modules/sun/jdk/main/module.xml and add com/
 Looks like this afterwards:
 
 ```
+(...)
 <dependencies>
   <system export="true">
     <paths>
       <path name="com/sun/management"/>
       <path name="com/sun/script/javascript"/>
+(...)
 ```
 This way the class can be loaded and the BuiltinOSProducer works as desired.
 
