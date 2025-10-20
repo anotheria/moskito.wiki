@@ -3,6 +3,8 @@
 _Please note that there is a [previous version of the ChangeLog here](https://confluence.opensource.anotheria.net/display/MSK/Change+Log)_
 
 ## Current - 4.0.5-SNAPSHOT
+* support for AutoConfiguration in SpringBoot3 (via springboot2 package, added org.springframework.boot.autoconfigure.AutoConfiguration.imports).
+* Small improvements/changes in logging.
 
 ## 4.0.4 - 2025-04-22
 * https://github.com/anotheria/moskito/issues/292
