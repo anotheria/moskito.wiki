@@ -5,6 +5,8 @@ _Please note that there is a [previous version of the ChangeLog here](https://co
 ## Current - 4.0.5-SNAPSHOT
 * support for AutoConfiguration in SpringBoot3 (via springboot2 package, added org.springframework.boot.autoconfigure.AutoConfiguration.imports).
 * Small improvements/changes in logging.
+* SECURITY_AND_CODE_QUALITY_ANALYSIS - Resource Leak - Process Not Destroyed
+
 
 ## 4.0.4 - 2025-04-22
 * https://github.com/anotheria/moskito/issues/292
