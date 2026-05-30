@@ -2,7 +2,7 @@
 
 _Please note that there is a [previous version of the ChangeLog here](https://confluence.opensource.anotheria.net/display/MSK/Change+Log)_
 
-## 4.0.7
+## 4.0.7 - 2026-05-30
 * Multiple dependency upgrades to fix various github dependency alerts.
 
 ## 4.0.6 - 2025-12-26
