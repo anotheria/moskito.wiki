@@ -2,6 +2,10 @@
 
 _Please note that there is a [previous version of the ChangeLog here](https://confluence.opensource.anotheria.net/display/MSK/Change+Log)_
 
+## 4.0.8 - 2026-05-30
+* Update dependency to ano-tags to 4.0.1 in order to update transitive dependency to bean-utils to 1.11.0
+
+
 ## 4.0.7 - 2026-05-30
 * Multiple dependency upgrades to fix various github dependency alerts.
 
