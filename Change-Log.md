@@ -2,6 +2,10 @@
 
 _Please note that there is a [previous version of the ChangeLog here](https://confluence.opensource.anotheria.net/display/MSK/Change+Log)_
 
+## 4.0.9 - 2026-06-27
+* Async support added to all non-deprecated servlet filters, so downstream async endpoints (e.g. SSE) can call request.startAsync() without an IllegalStateException. See https://github.com/anotheria/moskito/pull/294
+* Migrated the test suite from JUnit 4 to JUnit 5; parent upgraded to 4.4. See https://github.com/anotheria/moskito/pull/295
+
 ## 4.0.8 - 2026-05-30
 * Update dependency to ano-tags to 4.0.1 in order to update transitive dependency to bean-utils to 1.11.0
 
