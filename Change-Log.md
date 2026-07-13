@@ -2,7 +2,7 @@
 
 _Please note that there is a [previous version of the ChangeLog here](https://confluence.opensource.anotheria.net/display/MSK/Change+Log)_
 
-## 5.0.0 - unreleased (Java 17 baseline)
+## 5.0.0 - 2026-07-13 (Java 17 baseline)
 
 **Breaking changes:**
 * Minimum Java version raised from 11 to 17. See https://github.com/anotheria/moskito/pull/307
