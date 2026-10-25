@@ -2,6 +2,26 @@
 
 _Please note that there is a [previous version of the ChangeLog here](https://confluence.opensource.anotheria.net/display/MSK/Change+Log)_
 
+## 5.0.2 - 2026-10-25
+
+**Bug fixes:**
+* Per-interval values of levels no longer reset to 0 on every interval rollover. `currentRequests` could turn negative in an interval when a request started in the previous interval and finished in the current one, and `maxCurrentRequests` under-reported requests still running from the previous interval. Introduces the new value type `StatValueTypes.LEVEL`; `StatValueTypes.COUNTER` is deprecated and identical to it. Thanks to @dajiaohuang. See https://github.com/anotheria/moskito/issues/328 and https://github.com/anotheria/moskito/pull/326
+* Session min/max now start each interval at the current session count instead of showing constant defaults in intervals without session activity. The session count is now included in the session stats values. See https://github.com/anotheria/moskito/issues/330 and https://github.com/anotheria/moskito/pull/331
+* Memory and memory pool values no longer drop to 0 briefly after an interval rollover (often seen under load), `MemoryStats` min is no longer always 0, a memory spike is no longer carried over into the next interval's max, and memory pool min values are no longer capped at 2 GB. See https://github.com/anotheria/moskito/issues/329 and https://github.com/anotheria/moskito/pull/331
+* `moskito-webui` declares the JSTL api next to the impl, so wars depending on it no longer fail JSP compilation on containers that don't supply JSTL (e.g. Tomcat 10).
+
+**Dependency updates:**
+* Parent 4.6, which manages logback-classic and logback-core together (1.6.5) and slf4j-api 2.0.19; MoSKito's own logback-classic override is removed. See https://github.com/anotheria/moskito/pull/333
+* ano-util 4.0.10: jackson-databind is no longer pulled in transitively. MoSKito itself doesn't need it; 4.0.10 fixes the `NoClassDefFoundError` of 4.0.9 in the mail notification templates.
+* Minor/patch upgrades: AspectJ 1.9.26, ano-plass 4.1.1, commons-codec 1.23.0, commons-lang3 3.21.0, mockito 5.24.0, jstl-api 3.0.2, mongodb-driver-sync 5.13.0, rabbitmq amqp-client 5.37.0, maven-compiler-plugin 3.16.0. See https://github.com/anotheria/moskito/pull/334 and https://github.com/anotheria/moskito/pull/327
+
+## 5.0.1 - 2026-08-26
+* TopProducers ranking, previously a standalone project, integrated into the core product (engine in `moskito-core`, API and HTTP MCP in `moskito-webui`), with share score, score explanations, producer links and a taglib.
+* Interval listeners are isolated from each other: a failing listener no longer stops the update of the others.
+* Removed the deprecated `RequestURIFilter`.
+* Removed the ano-net dependency, DistributeMe and other dependency upgrades.
+* Renamed `getTresholdConfig` to `getThresholdConfig`. See https://github.com/anotheria/moskito/pull/318
+
 ## 5.0.0 - 2026-07-13 (Java 17 baseline)
 
 **Breaking changes:**
